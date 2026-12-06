@@ -37,7 +37,7 @@ x install gitui
 
 ## 流行度
 
-- **Star**: 22,702 · **Fork**: 811 · **开放 issue**: 1,114 · **贡献者**: 142
+- **Star**: 22,704 · **Fork**: 811 · **开放 issue**: 1,114 · **贡献者**: 142
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install gitui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 10 | 0 | 2 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 17 | 1 | 7 | 0 |
-| 90d | 2026-09-06 | 0 | 2 | 18 | 2 | 10 | 3 |
-| last180d | 2026-06-08 | 0 | 10 | 55 | 4 | 24 | 19 |
-| 360d | 2025-12-10 | 4 | 41 | 82 | 17 | 47 | 67 |
-| last720d | 2024-12-15 | 6 | 203 | 96 | 65 | 95 | 248 |
+| 30d | 2026-11-06 | 0 | 0 | 10 | 0 | 2 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 17 | 1 | 7 | 0 |
+| 90d | 2026-09-07 | 0 | 2 | 18 | 2 | 10 | 3 |
+| last180d | 2026-06-09 | 0 | 10 | 55 | 4 | 24 | 19 |
+| 360d | 2025-12-11 | 4 | 41 | 82 | 17 | 47 | 67 |
+| last720d | 2024-12-16 | 6 | 202 | 96 | 65 | 95 | 248 |
 
 ## Release 资产
 
@@ -67,20 +67,6 @@ x install gitui
 | [gitui-win.msi](https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.msi) | 5.9 MiB | `other` |
 | [gitui-win.tar.gz](https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.tar.gz) | 4.5 MiB | `native/unknown` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gitui) 上共有 **74** 个发行版报告此项目。**41** 个 ✅ 已是最新上游版本，**21** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.28.1` | ✅ latest |
-| Homebrew | `0.28.1` | ✅ latest |
-| Fedora rawhide | `0.28.1` | ✅ latest |
-| Nix unstable | `0.28.1` | ✅ latest |
-| Void | `0.28.1` | ✅ latest |
-| Alpine edge | `0.28.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.28.1` | ✅ latest |
-
 ## 改进这些数据
 
 gitui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gitui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +76,4 @@ gitui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:10:52Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:59:05Z._
