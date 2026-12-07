@@ -37,22 +37,22 @@ Total: **41,759** lines of code across **177** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 22,704 · **Forks**: 811 · **Open issues**: 1,114 · **Contributors**: 142
+- **Stars**: 22,705 · **Forks**: 812 · **Open issues**: 1,114 · **Contributors**: 142
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 1124 · **Open PRs**: 117 · **Closed issues**: 864 · **Open issues**: 250 · **Commits**: 2633
+- **Releases**: 67 · **Merged PRs**: 1124 · **Open PRs**: 118 · **Closed issues**: 864 · **Open issues**: 250 · **Commits**: 2633
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 10 | 0 | 2 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 17 | 1 | 7 | 0 |
-| 90d | 2026-09-07 | 0 | 2 | 18 | 2 | 10 | 3 |
-| last180d | 2026-06-09 | 0 | 10 | 55 | 4 | 24 | 19 |
-| 360d | 2025-12-11 | 4 | 41 | 82 | 17 | 47 | 67 |
-| last720d | 2024-12-16 | 6 | 202 | 96 | 65 | 95 | 248 |
+| 30d | 2026-11-07 | 0 | 0 | 11 | 0 | 2 | 0 |
+| last60d | 2026-10-08 | 0 | 0 | 17 | 1 | 6 | 0 |
+| 90d | 2026-09-08 | 0 | 2 | 19 | 2 | 10 | 3 |
+| last180d | 2026-06-10 | 0 | 10 | 56 | 4 | 24 | 19 |
+| 360d | 2025-12-12 | 4 | 41 | 83 | 17 | 47 | 59 |
+| last720d | 2024-12-17 | 6 | 202 | 97 | 65 | 95 | 247 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for gitui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:04Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T08:35:49Z._
