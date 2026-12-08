@@ -98,6 +98,19 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gitui
+  binname: gitui
+  visiblename: gitui
+  version: 0.28.1
+  origversion: 0.28.1-r1
+  status: newest
+  summary: Blazing fast terminal client for git
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: gitui
@@ -247,22 +260,6 @@
   maintainers:
     - tbier@posteo.de
 - repo: fedora_40
-  subrepo: release
-  srcname: rust-gitui
-  binnames:
-    - gitui
-    - rust-gitui-debuginfo
-    - rust-gitui-debugsource
-  visiblename: rust-gitui
-  version: 0.24.3
-  origversion: 0.24.3-4.fc40
-  status: legacy
-  summary: Blazing fast terminal-ui for git
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: rust-gitui
   binnames:
@@ -273,6 +270,22 @@
   version: 0.26.3
   origversion: 0.26.3-7.fc40
   status: outdated
+  summary: Blazing fast terminal-ui for git
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: rust-gitui
+  binnames:
+    - gitui
+    - rust-gitui-debuginfo
+    - rust-gitui-debugsource
+  visiblename: rust-gitui
+  version: 0.24.3
+  origversion: 0.24.3-4.fc40
+  status: legacy
   summary: Blazing fast terminal-ui for git
   licenses:
     - MIT
@@ -311,6 +324,30 @@
   categories:
     - Unspecified
 - repo: fedora_42
+  subrepo: release
+  srcname: rust-gitui
+  binnames:
+    - gitui
+    - rust-gitui-debuginfo
+    - rust-gitui-debugsource
+  visiblename: rust-gitui
+  version: 0.26.3
+  origversion: 0.26.3-5.fc42
+  status: legacy
+  summary: Blazing fast terminal-ui for git
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: gnuguix
+  srcname: gitui
+  binname: gitui
+  visiblename: gitui
+  version: 0.28.1
+  origversion: null
+  status: newest
+  summary: Terminal UI for git
+- repo: fedora_42
   subrepo: updates
   srcname: rust-gitui
   binnames:
@@ -326,7 +363,7 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_43
   subrepo: release
   srcname: rust-gitui
   binnames:
@@ -334,8 +371,8 @@
     - rust-gitui-debuginfo
     - rust-gitui-debugsource
   visiblename: rust-gitui
-  version: 0.26.3
-  origversion: 0.26.3-5.fc42
+  version: 0.27.0
+  origversion: 0.27.0-2.fc43
   status: legacy
   summary: Blazing fast terminal-ui for git
   licenses:
@@ -358,17 +395,27 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_43
-  subrepo: release
+- repo: starkos
+  subrepo: extra
+  srcname: gitui
+  visiblename: gitui
+  version: 0.28.1
+  origversion: 0.28.1-1
+  status: newest
+  summary: Blazing fast terminal-ui for git written in rust
+  maintainers:
+    - starkos@disroot.org
+- repo: fedora_44
+  subrepo: updates
   srcname: rust-gitui
   binnames:
     - gitui
     - rust-gitui-debuginfo
     - rust-gitui-debugsource
   visiblename: rust-gitui
-  version: 0.27.0
-  origversion: 0.27.0-2.fc43
-  status: legacy
+  version: 0.28.1
+  origversion: 0.28.1-4.fc44
+  status: newest
   summary: Blazing fast terminal-ui for git
   licenses:
     - MIT
@@ -385,22 +432,6 @@
   version: 0.28.0
   origversion: 0.28.0-4.fc44
   status: legacy
-  summary: Blazing fast terminal-ui for git
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_44
-  subrepo: updates
-  srcname: rust-gitui
-  binnames:
-    - gitui
-    - rust-gitui-debuginfo
-    - rust-gitui-debugsource
-  visiblename: rust-gitui
-  version: 0.28.1
-  origversion: 0.28.1-4.fc44
-  status: newest
   summary: Blazing fast terminal-ui for git
   licenses:
     - MIT
@@ -508,14 +539,6 @@
     - ZLIB
   categories:
     - dev-vcs
-- repo: gnuguix
-  srcname: gitui
-  binname: gitui
-  visiblename: gitui
-  version: 0.28.1
-  origversion: null
-  status: newest
-  summary: Terminal UI for git
 - repo: homebrew
   srcname: gitui
   visiblename: gitui
@@ -933,16 +956,6 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
-- repo: starkos
-  subrepo: extra
-  srcname: gitui
-  visiblename: gitui
-  version: 0.28.1
-  origversion: 0.28.1-1
-  status: newest
-  summary: Blazing fast terminal-ui for git written in rust
-  maintainers:
-    - starkos@disroot.org
 - repo: termux
   srcname: gitui
   binname: gitui
