@@ -37,22 +37,22 @@ Total: **41,759** lines of code across **177** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 22,761 · **Forks**: 820 · **Open issues**: 1,116 · **Contributors**: 141
+- **Stars**: 22,763 · **Forks**: 821 · **Open issues**: 1,116 · **Contributors**: 141
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 1124 · **Open PRs**: 133 · **Closed issues**: 864 · **Open issues**: 252 · **Commits**: 2633
+- **Releases**: 67 · **Merged PRs**: 1124 · **Open PRs**: 134 · **Closed issues**: 864 · **Open issues**: 252 · **Commits**: 2633
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 21 | 0 | 2 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 28 | 1 | 5 | 0 |
-| 90d | 2026-09-27 | 0 | 2 | 33 | 2 | 10 | 3 |
-| last180d | 2026-06-29 | 0 | 8 | 56 | 4 | 24 | 18 |
-| 360d | 2025-12-31 | 2 | 34 | 97 | 14 | 44 | 55 |
-| last720d | 2025-01-05 | 6 | 195 | 112 | 63 | 96 | 246 |
+| 30d | 2026-11-27 | 0 | 0 | 22 | 0 | 2 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 29 | 1 | 5 | 0 |
+| 90d | 2026-09-28 | 0 | 2 | 34 | 1 | 10 | 3 |
+| last180d | 2026-06-30 | 0 | 8 | 57 | 4 | 23 | 18 |
+| 360d | 2026-01-01 | 2 | 33 | 96 | 14 | 43 | 55 |
+| last720d | 2025-01-06 | 6 | 195 | 113 | 63 | 96 | 246 |
 
 ## Release assets
 
@@ -67,20 +67,6 @@ Total: **41,759** lines of code across **177** files in the top 5 languages.
 | [gitui-win.msi](https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.msi) | 5.9 MiB | `other` |
 | [gitui-win.tar.gz](https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.tar.gz) | 4.5 MiB | `native/unknown` |
 
-## Distribution status
-
-Reported by **77** distros on [repology.org](https://repology.org/project/gitui). **42** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.28.1` | ✅ latest |
-| Homebrew | `0.28.1` | ✅ latest |
-| Fedora rawhide | `0.28.1` | ✅ latest |
-| Nix unstable | `0.28.1` | ✅ latest |
-| Void | `0.28.1` | ✅ latest |
-| Alpine edge | `0.28.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.28.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gitui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +76,4 @@ Install metadata for gitui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:14:00Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:00:37Z._
